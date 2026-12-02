@@ -12,7 +12,7 @@ export interface MoneyInputProps {
 	onChange?: (value: Money) => void;
 	value?: Money | MoneyObject;
 	defaultCurrency?: Currency; // Defaults to Money.CAD
-	onBlur?: (ev: any) => void;
+	onBlur?: (ev: any) => void; // Optional
 	prefix?: string; // Defaults to currency symbol
 	showPrefix?: boolean; // Defaults to false
 	locked?: boolean; // Defaults to false
