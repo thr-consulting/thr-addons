@@ -3,6 +3,12 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [21.0.5](https://github.com/thr-consulting/thr-addons/compare/v21.0.4...v21.0.5) (2026-12-02)
+
+### Features
+
+- comment ([7b4ef1d](https://github.com/thr-consulting/thr-addons/commit/7b4ef1d82de3d7cd9eda9c49e939e99ce26ce633))
+
 ## [21.0.4](https://github.com/thr-consulting/thr-addons/compare/v21.0.3...v21.0.4) (2026-12-02)
 
 **Note:** Version bump only for package @thx/controls
