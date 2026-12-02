@@ -4,12 +4,14 @@ import {useImperativeHandle, Children, createElement} from 'react';
 import type {ReactNode} from 'react';
 import type {TFormConfig, TFormProps} from './types';
 import {useTForm} from './useTForm';
+import {useUnsavedChanges} from './useUnsavedChanges';
 
 const d = debug('thx.controls.form.TForm');
 
 export function TForm<Values extends FormikValues = FormikValues>(props: TFormConfig<Values>) {
 	const tbag = useTForm<Values>(props);
 	const {component, render, children, innerRef} = props;
+	useUnsavedChanges(props.unsavedChangesFormId, tbag.dirty || !!props.unsavedChangesDirty, props.unsavedChangesActive);
 
 	// This allows folks to pass a ref to <Formik />
 	useImperativeHandle(innerRef, () => tbag);

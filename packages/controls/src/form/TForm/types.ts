@@ -35,4 +35,7 @@ export interface TFormConfig<Values, InitialValues = any> extends Omit<FormikCon
 	onValidate?: (isValid: boolean) => void;
 	getSubmitFn?: (submitFormFn: () => Promise<void> | Promise<any>) => void;
 	onChange?: (values: Values) => void;
+	unsavedChangesFormId?: string;
+	unsavedChangesDirty?: boolean;
+	unsavedChangesActive?: boolean;
 }
