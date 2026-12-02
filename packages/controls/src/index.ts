@@ -15,6 +15,7 @@ export type {YearSelectProps} from './date/YearSelect';
 
 // Form
 export {useTForm, TForm} from './form/TForm';
+export {TFormUnsavedChangesContext} from './form/TForm';
 export type {TFormProps} from './form/TForm';
 
 // Inputs

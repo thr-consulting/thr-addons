@@ -15,7 +15,7 @@ export function useTForm<Values extends FormikValues = FormikValues, InitialValu
 		// eslint-disable-next-line react-hooks/exhaustive-deps
 	}, [formik.isValid, config.onValidate]);
 
-	// Get submit function
+	// Get the submit function
 	useEffect(() => {
 		if (config.getSubmitFn) config.getSubmitFn(formik.submitForm);
 		// eslint-disable-next-line react-hooks/exhaustive-deps
