@@ -114,6 +114,7 @@ const createLegacyConfig = options => {
 			'react/jsx-filename-extension': ['error', {extensions: ['.tsx']}],
 			'react/require-default-props': 'off',
 			'react/prefer-stateless-function': 'error',
+			'react/no-multi-comp': ['error', {ignoreStateless: false}],
 			'react/no-unknown-property': ['error', {ignore: ['for']}],
 			'react/no-unused-prop-types': 'off',
 			'react/no-typos': 'off',

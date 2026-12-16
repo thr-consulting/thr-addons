@@ -7,6 +7,8 @@ import {Button, Grid, Icon, Modal} from 'semantic-ui-react';
 import {TForm} from '../../form/TForm';
 import {DropdownCell} from './DropdownCell';
 import {HoverCell} from './HoverCell';
+import {HoverStoryRightHeader as RightHeader} from './HoverStoryRightHeader';
+import {HoverStoryTrashIcon as TrashIcon} from './HoverStoryTrashIcon';
 import {MoneyCell} from './MoneyCell';
 import {MoneyEditCell} from './MoneyEditCell';
 import {MoneySumFooter} from './MoneySumFooter';
@@ -26,14 +28,6 @@ const options = [
 	{key: 'a', text: 'The Letter A', value: 'a'},
 	{key: 'b', text: 'The Letter B', value: 'b'},
 ];
-
-function RightHeader({title}: {title: string}) {
-	return <div style={{textAlign: 'right'}}>{title}</div>;
-}
-
-function TrashIcon({onClick}: {onClick: () => void}) {
-	return <Icon name="trash alternate" color="red" style={{cursor: 'pointer'}} onClick={onClick} />;
-}
 
 export function WithHover() {
 	const [, updateArgs] = useArgs();
