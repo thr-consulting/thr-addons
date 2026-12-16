@@ -50,6 +50,7 @@
 		"use-deep-compare-effect": "1.4.0"
 	},
 	"devDependencies": {
+		"@storybook/client-api": "^7.6.20",
 		"@thx/rollup-config-thx": "^21.0.0"
 	},
 	"peerDependencies": {
