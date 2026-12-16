@@ -3,6 +3,7 @@ import type {Meta} from '@storybook/react';
 import debug from 'debug';
 import {Radio} from 'semantic-ui-react';
 import {RadioGroup} from './RadioGroup';
+export {WithoutRadioGroup} from './WithoutRadioGroup';
 
 const d = debug('thx.controls.inputs.RadioGroup.radiogroup.stories');
 
@@ -36,38 +37,3 @@ Main.args = {
 	value: undefined,
 };
 
-export function WithoutRadioGroup(args) {
-	const [, updateArgs] = useArgs();
-
-	const val = args.value;
-
-	return (
-		<>
-			<p>This shows how you can use the Radio component without the group.</p>
-			<Radio
-				label="Choice A"
-				name="radioGroup"
-				value="aa"
-				checked={val === 'aa'}
-				onChange={(e, {value}) => {
-					updateArgs({value});
-					args.onChange && args.onChange(value);
-				}}
-			/>
-			<Radio
-				label="Choice B"
-				name="radioGroup"
-				value="bb"
-				checked={val === 'bb'}
-				onChange={(e, {value}) => {
-					updateArgs({value});
-					args.onChange && args.onChange(value);
-				}}
-			/>
-		</>
-	);
-}
-
-WithoutRadioGroup.args = {
-	value: undefined,
-};
