@@ -51,7 +51,8 @@
 	},
 	"devDependencies": {
 		"@storybook/client-api": "^7.6.20",
-		"@thx/rollup-config-thx": "^21.0.0"
+		"@thx/rollup-config-thx": "^21.0.0",
+		"yup": "^0.32.11"
 	},
 	"peerDependencies": {
 		"react": "17.x",
