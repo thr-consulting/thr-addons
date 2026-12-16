@@ -37,4 +37,3 @@ export function Main(args) {
 Main.args = {
 	value: undefined,
 };
-
